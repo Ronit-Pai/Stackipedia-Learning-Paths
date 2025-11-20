@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Stack Details • Stackipedia</title>
+  <link rel="stylesheet" href="../styles/app.css">
+
+  <style>
+    body {
+      background-image: none;
+    }
+  </style>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat+Alternates:wght@600;700&family=Exo+2:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <header class="site-header">
+    <div class="nav-wrap">
+      <div class="logo"><a href="index.html">Stackipedia</a></div>
+      <nav class="primary-nav">
+        <a href="app.html">← Back to Stacks</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero section with stack header -->
+    <section class="details-hero">
+      <div class="hero-glow" aria-hidden="true"></div>
+      <div class="details-hero-content">
+        <div class="stack-header">
+          <span class="stack-logo-large" id="stack-logo">🔰</span>
+          <div>
+            <h1 id="stack-name">Loading...</h1>
+            <p class="stack-tagline-large" id="stack-tagline"></p>
+          </div>
+        </div>
+        <p class="stack-description" id="stack-description"></p>
+        <div class="stack-quick-info">
+          <div class="info-item">
+            <span class="info-label">Difficulty</span>
+            <span class="info-value" id="difficulty">-</span>
+          </div>
+          <div class="info-item">
+            <span class="info-label">Time to Learn</span>
+            <span class="info-value" id="time-to-learn">-</span>
+          </div>
+          <div class="info-item">
+            <span class="info-label">Languages</span>
+            <span class="info-value" id="languages">-</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Main content with sidebar -->
+    <div class="stack-details-main">
+      <!-- Sidebar navigation -->
+      <aside class="sidebar">
+        <h3>Quick Navigation</h3>
+        <ul>
+          <li><a href="#overview">Overview</a></li>
+          <li><a href="#setup">Setup & Installation</a></li>
+          <li><a href="#roadmap">Learning Roadmap</a></li>
+          <li><a href="#resources">Resources</a></li>
+          <li><a href="#applications">Applications</a></li>
+          <li><a href="#pros-cons">Pros & Cons</a></li>
+        </ul>
+      </aside>
+
+      <!-- Main content -->
+      <div class="content">
+        <!-- Overview -->
+        <section class="section" id="overview">
+          <h2>Overview</h2>
+          <div class="content-card">
+            <h3>Technologies Included</h3>
+            <div class="tech-list" id="technologies"></div>
+            
+            <h3 style="margin-top: 24px;">Career Opportunities</h3>
+            <div class="career-list" id="careers"></div>
+            
+            <h3 style="margin-top: 24px;">Prerequisites</h3>
+            <ul id="prerequisites"></ul>
+          </div>
+        </section>
+
+        <!-- Setup & Installation -->
+        <section class="section" id="setup">
+          <h2>🛠️ Setup & Installation</h2>
+          <div class="content-card">
+            <h3>Steps to Get Started</h3>
+            <ol id="setup-steps"></ol>
+            
+            <h3 style="margin-top: 24px;">Essential Commands</h3>
+            <div class="command-list" id="commands"></div>
+          </div>
+        </section>
+
+        <!-- Learning Roadmap -->
+        <section class="section" id="roadmap">
+          <h2>🗺️ Learning Roadmap</h2>
+          <div class="content-card">
+            <div class="roadmap-container" id="roadmap-steps"></div>
+          </div>
+        </section>
+
+        <!-- Resources -->
+        <section class="section" id="resources">
+          <h2>📚 Learning Resources</h2>
+          
+          <div class="content-card">
+            <h3>📖 Official Documentation</h3>
+            <div class="resource-grid" id="documentation"></div>
+          </div>
+
+          <div class="content-card">
+            <h3>🎥 Video Tutorials</h3>
+            <div class="resource-grid" id="tutorials"></div>
+          </div>
+
+          <div class="content-card">
+            <h3>💻 GitHub Repositories</h3>
+            <div class="resource-grid" id="github-repos"></div>
+          </div>
+
+          <div class="content-card">
+            <h3>🎓 Certifications</h3>
+            <div class="cert-list" id="certifications"></div>
+          </div>
+
+          <div class="content-card">
+            <h3>📝 Articles & Guides</h3>
+            <div class="resource-grid" id="articles"></div>
+          </div>
+        </section>
+
+        <!-- Applications -->
+        <section class="section" id="applications">
+          <h2>💡 Real-World Applications</h2>
+          <div class="content-card">
+            <div class="applications-grid" id="applications-list"></div>
+          </div>
+        </section>
+
+        <!-- Pros & Cons -->
+        <section class="section" id="pros-cons">
+          <h2>⚖️ Pros & Cons</h2>
+          <div class="pros-cons-container">
+            <div class="content-card pros-card">
+              <h3>✅ Advantages</h3>
+              <ul id="pros-list"></ul>
+            </div>
+            <div class="content-card cons-card">
+              <h3>⚠️ Considerations</h3>
+              <ul id="cons-list"></ul>
+            </div>
+          </div>
+        </section>
+      </div>
+    </div>
+  </main>
+
+  <footer>
+    <div class="footer-inner">
+      <div class="brand">
+        <div class="logo">Stackipedia</div>
+        <p class="footnote">© <span id="year"></span> Stackipedia. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+  <script src="../scripts/stack-details.js"></script>
+</body>
+</html>

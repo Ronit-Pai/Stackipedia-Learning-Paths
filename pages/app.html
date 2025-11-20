@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Stackipedia • Explore Stacks</title>
+  <link rel="stylesheet" href="../styles/app.css">
+
+  <!-- Remove background-image for this page(bit interferaing) -->
+  <style>
+    body {
+      background-image: none;
+    }
+    
+  </style>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat+Alternates:wght@600;700&family=Exo+2:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <header class="site-header">
+    <div class="nav-wrap">
+      <div class="logo"><a href="index.html">Stackipedia</a></div>
+      <nav class="primary-nav">
+        <a href="index.html" id="logout-btn" class="btn btn-ghost">Back</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" style="min-height: 40vh; padding-top: 120px;">
+      <div class="hero-inner">
+        <p class="eyebrow">Curated learning paths</p>
+        <h1>Pick your next stack</h1>
+        <p class="subcopy">Browse technology stacks with difficulty, career roles, and a bite-sized roadmap to begin.</p>
+      </div>
+      <div class="hero-glow" aria-hidden="true"></div>
+      <div class="orb orb-a" aria-hidden="true"></div>
+      <div class="orb orb-b" aria-hidden="true"></div>
+    </section>
+
+    <section class="section features" id="stacks">
+      <h2>Stacks</h2>
+      <div class="grid" id="stack-grid">
+        <!-- Cards injected by app.js -->
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="footer-inner">
+      <div class="brand">
+        <div class="logo">Stackipedia</div>
+        <p class="footnote">© <span id="year"></span> Stackipedia. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+  <script src="../scripts/app.js"></script>
+</body>
+</html>
+
+

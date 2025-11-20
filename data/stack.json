@@ -1,0 +1,1146 @@
+[
+  {
+    "id": "mern-stack",
+    "name": "MERN Stack",
+    "logo": "🔰",
+    "image": "https://images.unsplash.com/photo-1627398242454-45a1465c2479?w=400&h=300&fit=crop",
+    "tagline": "Full-stack JavaScript development",
+    "description": "MERN stack combines MongoDB, Express.js, React, and Node.js to build modern full-stack web applications using JavaScript throughout.",
+    "difficulty": "Intermediate",
+    "timeToLearn": "4-6 months",
+    "careers": ["Full Stack Developer", "Web Developer", "JavaScript Engineer"],
+    "technologies": ["MongoDB", "Express.js", "React", "Node.js"],
+    "languages": ["JavaScript", "HTML", "CSS"],
+    "prerequisites": ["JavaScript basics", "HTML/CSS", "Git basics"],
+    
+    "setup": {
+      "steps": [
+        "Install Node.js (v18+) from nodejs.org",
+        "Install MongoDB Community Edition or use MongoDB Atlas (cloud)",
+        "Install a code editor like VS Code",
+        "Set up Git for version control",
+        "Install Postman for API testing"
+      ],
+      "commands": [
+        "node --version",
+        "npm --version",
+        "npm install -g create-react-app",
+        "npx create-react-app my-app"
+      ]
+    },
+    
+    "roadmap": [
+      "Learn JavaScript fundamentals (ES6+)",
+      "Master HTML & CSS basics",
+      "Understand Node.js and npm",
+      "Build REST APIs with Express.js",
+      "Learn MongoDB and Mongoose ODM",
+      "Master React components and hooks",
+      "Connect frontend to backend",
+      "Deploy full-stack applications"
+    ],
+    
+    "resources": {
+      "documentation": [
+        { "name": "MongoDB Docs", "url": "https://docs.mongodb.com/" },
+        { "name": "Express.js Guide", "url": "https://expressjs.com/" },
+        { "name": "React Documentation", "url": "https://react.dev/" },
+        { "name": "Node.js Docs", "url": "https://nodejs.org/docs/" }
+      ],
+      "tutorials": [
+        { "name": "freeCodeCamp - MERN Stack", "url": "https://www.freecodecamp.org/" },
+        { "name": "The Net Ninja - MERN Tutorial", "url": "https://www.youtube.com/@NetNinja" },
+        { "name": "Traversy Media - MERN Crash Course", "url": "https://www.youtube.com/@TraversyMedia" }
+      ],
+      "githubRepos": [
+        { "name": "MERN Starter", "url": "https://github.com/amazingandyyy/mern-stack-example" },
+        { "name": "MERN Auth", "url": "https://github.com/bradtraversy/mern-auth" },
+        { "name": "MERN E-commerce", "url": "https://github.com/basir/amazona" }
+      ],
+      "certifications": [
+        { "name": "MongoDB Developer Path", "provider": "MongoDB University" },
+        { "name": "React Developer Certificate", "provider": "Meta (Coursera)" },
+        { "name": "Node.js Certification", "provider": "OpenJS Foundation" }
+      ],
+      "articles": [
+        { "name": "MERN Stack Explained", "url": "https://www.mongodb.com/mern-stack" },
+        { "name": "Building Your First MERN App", "url": "https://medium.com/" }
+      ]
+    },
+    
+    "applications": [
+      "Social media platforms",
+      "E-commerce websites",
+      "Real-time chat applications",
+      "Content management systems",
+      "Dashboard and analytics tools",
+      "Booking and reservation systems"
+    ],
+    
+    "pros": [
+      "Single language (JavaScript) across the stack",
+      "Large community and ecosystem",
+      "Excellent for real-time applications",
+      "Scalable and flexible"
+    ],
+    
+    "cons": [
+      "JavaScript fatigue from frequent updates",
+      "Not ideal for CPU-intensive tasks",
+      "Requires understanding of async programming"
+    ]
+  },
+  
+  {
+    "id": "mean-stack",
+    "name": "MEAN Stack",
+    "logo": "⚡",
+    "image": "https://images.unsplash.com/photo-1517694712202-14dd9538aa97?w=400&h=300&fit=crop",
+    "tagline": "Enterprise-grade JavaScript framework",
+    "description": "MEAN stack uses MongoDB, Express.js, Angular, and Node.js for building robust, scalable enterprise applications with TypeScript support.",
+    "difficulty": "Advanced",
+    "timeToLearn": "6-8 months",
+    "careers": ["Full Stack Developer", "Enterprise Developer", "Angular Developer"],
+    "technologies": ["MongoDB", "Express.js", "Angular", "Node.js", "TypeScript"],
+    "languages": ["TypeScript", "JavaScript", "HTML", "CSS"],
+    "prerequisites": ["JavaScript/TypeScript", "OOP concepts", "REST APIs"],
+    
+    "setup": {
+      "steps": [
+        "Install Node.js (v18+)",
+        "Install Angular CLI globally",
+        "Set up MongoDB (local or cloud)",
+        "Install VS Code with Angular extensions",
+        "Configure TypeScript environment"
+      ],
+      "commands": [
+        "npm install -g @angular/cli",
+        "ng version",
+        "ng new my-app",
+        "ng serve"
+      ]
+    },
+    
+    "roadmap": [
+      "Master TypeScript fundamentals",
+      "Learn Angular architecture and components",
+      "Understand RxJS and Observables",
+      "Build RESTful APIs with Express",
+      "Integrate MongoDB with Mongoose",
+      "Implement authentication and authorization",
+      "Master Angular routing and state management",
+      "Deploy enterprise applications"
+    ],
+    
+    "resources": {
+      "documentation": [
+        { "name": "Angular Docs", "url": "https://angular.io/docs" },
+        { "name": "TypeScript Handbook", "url": "https://www.typescriptlang.org/docs/" },
+        { "name": "Express.js Guide", "url": "https://expressjs.com/" }
+      ],
+      "tutorials": [
+        { "name": "Angular University", "url": "https://angular-university.io/" },
+        { "name": "Academind - Angular Guide", "url": "https://www.youtube.com/@academind" }
+      ],
+      "githubRepos": [
+        { "name": "MEAN Stack Starter", "url": "https://github.com/linnovate/mean" },
+        { "name": "Angular CRUD", "url": "https://github.com/bezkoder/angular-node-express-mongodb" }
+      ],
+      "certifications": [
+        { "name": "Angular Certification", "provider": "Google Developers" }
+      ],
+      "articles": [
+        { "name": "MEAN vs MERN", "url": "https://www.mongodb.com/" }
+      ]
+    },
+    
+    "applications": [
+      "Enterprise resource planning (ERP)",
+      "Customer relationship management (CRM)",
+      "Large-scale web applications",
+      "Single-page applications (SPA)",
+      "Progressive web apps (PWA)"
+    ],
+    
+    "pros": [
+      "Strong typing with TypeScript",
+      "Better for large enterprise applications",
+      "Comprehensive framework with CLI tools",
+      "Excellent testing support"
+    ],
+    
+    "cons": [
+      "Steeper learning curve",
+      "More verbose than React",
+      "Frequent breaking changes in Angular"
+    ]
+  },
+  
+  {
+    "id": "python-django",
+    "name": "Python Django",
+    "logo": "🐍",
+    "image": "https://images.unsplash.com/photo-1526379879527-8559ecfcaec0?w=400&h=300&fit=crop",
+    "tagline": "Batteries-included web framework",
+    "description": "Django is a high-level Python web framework that enables rapid development of secure and maintainable websites with its 'batteries-included' philosophy.",
+    "difficulty": "Beginner to Intermediate",
+    "timeToLearn": "3-5 months",
+    "careers": ["Backend Developer", "Full Stack Developer", "Python Developer", "Data Engineer"],
+    "technologies": ["Django", "PostgreSQL", "Redis", "Celery"],
+    "languages": ["Python", "HTML", "CSS", "SQL"],
+    "prerequisites": ["Python basics", "SQL fundamentals", "HTML/CSS"],
+    
+    "setup": {
+      "steps": [
+        "Install Python 3.10+ from python.org",
+        "Set up a virtual environment",
+        "Install Django using pip",
+        "Install PostgreSQL (or use SQLite for development)",
+        "Install a code editor (VS Code, PyCharm)"
+      ],
+      "commands": [
+        "python --version",
+        "pip install virtualenv",
+        "virtualenv venv",
+        "source venv/bin/activate",
+        "pip install django",
+        "django-admin startproject myproject"
+      ]
+    },
+    
+    "roadmap": [
+      "Learn Python fundamentals",
+      "Understand Django project structure",
+      "Master Django models and ORM",
+      "Build views and templates",
+      "Implement user authentication",
+      "Work with forms and validation",
+      "Create REST APIs with Django REST Framework",
+      "Deploy Django applications"
+    ],
+    
+    "resources": {
+      "documentation": [
+        { "name": "Django Documentation", "url": "https://docs.djangoproject.com/" },
+        { "name": "Django REST Framework", "url": "https://www.django-rest-framework.org/" }
+      ],
+      "tutorials": [
+        { "name": "Django for Beginners", "url": "https://djangoforbeginners.com/" },
+        { "name": "Corey Schafer - Django Tutorial", "url": "https://www.youtube.com/@coreyms" },
+        { "name": "Django Girls Tutorial", "url": "https://tutorial.djangogirls.org/" }
+      ],
+      "githubRepos": [
+        { "name": "Django Awesome", "url": "https://github.com/wsvincent/awesome-django" },
+        { "name": "Django Blog", "url": "https://github.com/divanov11/StudyBud" }
+      ],
+      "certifications": [
+        { "name": "Python for Everybody", "provider": "Coursera (University of Michigan)" },
+        { "name": "Django Web Framework", "provider": "Meta (Coursera)" }
+      ],
+      "articles": [
+        { "name": "Django Best Practices", "url": "https://django-best-practices.readthedocs.io/" }
+      ]
+    },
+    
+    "applications": [
+      "Content management systems",
+      "Social networking sites",
+      "E-commerce platforms",
+      "Data analytics dashboards",
+      "API backends",
+      "Scientific computing platforms"
+    ],
+    
+    "pros": [
+      "Rapid development with built-in features",
+      "Excellent security features",
+      "Great for data-driven applications",
+      "Strong ORM and admin interface"
+    ],
+    
+    "cons": [
+      "Monolithic architecture can be limiting",
+      "Learning curve for beginners",
+      "Overkill for simple applications"
+    ]
+  },
+
+  {
+    "id": "lamp-stack",
+    "name": "LAMP Stack",
+    "logo": "💡",
+    "image": "https://images.unsplash.com/photo-1544197150-b99a580bb7a8?w=400&h=300&fit=crop",
+    "tagline": "Classic web development stack",
+    "description": "LAMP (Linux, Apache, MySQL, PHP) is a time-tested open-source web development platform that powers millions of websites worldwide.",
+    "difficulty": "Beginner",
+    "timeToLearn": "2-4 months",
+    "careers": ["Web Developer", "PHP Developer", "Backend Developer", "WordPress Developer"],
+    "technologies": ["Linux", "Apache", "MySQL", "PHP"],
+    "languages": ["PHP", "SQL", "HTML", "CSS", "JavaScript"],
+    "prerequisites": ["Basic programming concepts", "HTML/CSS basics", "Command line basics"],
+    
+    "setup": {
+      "steps": [
+        "Install XAMPP or WAMP for local development",
+        "Set up Apache web server",
+        "Install MySQL database",
+        "Configure PHP environment",
+        "Install phpMyAdmin for database management"
+      ],
+      "commands": [
+        "php --version",
+        "mysql --version",
+        "apache2 -v",
+        "sudo systemctl start apache2",
+        "sudo systemctl start mysql"
+      ]
+    },
+    
+    "roadmap": [
+      "Learn PHP syntax and fundamentals",
+      "Understand Apache configuration",
+      "Master MySQL and SQL queries",
+      "Build dynamic web pages with PHP",
+      "Implement user authentication",
+      "Work with sessions and cookies",
+      "Create CRUD applications",
+      "Deploy to production servers"
+    ],
+    
+    "resources": {
+      "documentation": [
+        { "name": "PHP Manual", "url": "https://www.php.net/manual/" },
+        { "name": "MySQL Documentation", "url": "https://dev.mysql.com/doc/" },
+        { "name": "Apache HTTP Server", "url": "https://httpd.apache.org/docs/" }
+      ],
+      "tutorials": [
+        { "name": "PHP Tutorial - W3Schools", "url": "https://www.w3schools.com/php/" },
+        { "name": "Traversy Media - PHP Crash Course", "url": "https://www.youtube.com/@TraversyMedia" },
+        { "name": "PHP For Beginners", "url": "https://laracasts.com/series/php-for-beginners" }
+      ],
+      "githubRepos": [
+        { "name": "PHP The Right Way", "url": "https://github.com/codeguy/php-the-right-way" },
+        { "name": "PHP CRUD Tutorial", "url": "https://github.com/panique/php-crud" }
+      ],
+      "certifications": [
+        { "name": "Zend Certified PHP Engineer", "provider": "Zend" },
+        { "name": "MySQL Developer Certification", "provider": "Oracle" }
+      ],
+      "articles": [
+        { "name": "Modern PHP Development", "url": "https://www.php.net/" }
+      ]
+    },
+    
+    "applications": [
+      "Content management systems (WordPress, Drupal)",
+      "E-commerce platforms",
+      "Custom web applications",
+      "Blog platforms",
+      "Forum software",
+      "Intranet applications"
+    ],
+    
+    "pros": [
+      "Easy to learn for beginners",
+      "Vast hosting support",
+      "Large ecosystem and community",
+      "Cost-effective development"
+    ],
+    
+    "cons": [
+      "PHP can be inconsistent",
+      "Less suitable for modern SPAs",
+      "Security concerns if not properly configured"
+    ]
+  },
+
+  {
+    "id": "flask-python",
+    "name": "Flask (Python)",
+    "logo": "🧪",
+    "image": "https://images.unsplash.com/photo-1555949963-ff9fe0c870eb?w=400&h=300&fit=crop",
+    "tagline": "Lightweight Python microframework",
+    "description": "Flask is a micro web framework for Python that provides the essentials for web development while giving you the freedom to choose your tools and libraries.",
+    "difficulty": "Beginner to Intermediate",
+    "timeToLearn": "2-3 months",
+    "careers": ["Backend Developer", "API Developer", "Python Developer", "ML Engineer"],
+    "technologies": ["Flask", "SQLAlchemy", "Jinja2", "PostgreSQL"],
+    "languages": ["Python", "HTML", "CSS", "SQL"],
+    "prerequisites": ["Python basics", "HTTP fundamentals", "Basic web concepts"],
+    
+    "setup": {
+      "steps": [
+        "Install Python 3.8+",
+        "Create a virtual environment",
+        "Install Flask using pip",
+        "Set up a database (SQLite, PostgreSQL)",
+        "Install Flask extensions as needed"
+      ],
+      "commands": [
+        "python -m venv venv",
+        "source venv/bin/activate",
+        "pip install flask",
+        "flask --version",
+        "flask run"
+      ]
+    },
+    
+    "roadmap": [
+      "Learn Python fundamentals",
+      "Understand Flask basics and routing",
+      "Master Jinja2 templating",
+      "Work with Flask forms and validation",
+      "Implement database integration with SQLAlchemy",
+      "Build RESTful APIs",
+      "Add authentication and authorization",
+      "Deploy Flask applications"
+    ],
+    
+    "resources": {
+      "documentation": [
+        { "name": "Flask Documentation", "url": "https://flask.palletsprojects.com/" },
+        { "name": "SQLAlchemy Docs", "url": "https://docs.sqlalchemy.org/" }
+      ],
+      "tutorials": [
+        { "name": "Flask Mega Tutorial", "url": "https://blog.miguelgrinberg.com/post/the-flask-mega-tutorial-part-i-hello-world" },
+        { "name": "Corey Schafer - Flask Tutorial", "url": "https://www.youtube.com/@coreyms" },
+        { "name": "Real Python - Flask", "url": "https://realpython.com/tutorials/flask/" }
+      ],
+      "githubRepos": [
+        { "name": "Flask Boilerplate", "url": "https://github.com/mjhea0/flask-boilerplate" },
+        { "name": "Awesome Flask", "url": "https://github.com/mjhea0/awesome-flask" }
+      ],
+      "certifications": [
+        { "name": "Python Web Development", "provider": "Coursera" }
+      ],
+      "articles": [
+        { "name": "Flask vs Django", "url": "https://realpython.com/" }
+      ]
+    },
+    
+    "applications": [
+      "RESTful APIs",
+      "Microservices",
+      "Machine learning model deployment",
+      "Prototype web applications",
+      "Data visualization dashboards",
+      "IoT backends"
+    ],
+    
+    "pros": [
+      "Simple and lightweight",
+      "Great for small to medium projects",
+      "Flexible and unopinionated",
+      "Easy to learn and get started"
+    ],
+    
+    "cons": [
+      "Manual setup for many features",
+      "Lacks built-in admin interface",
+      "Can become complex for large applications"
+    ]
+  },
+
+  {
+    "id": "ruby-on-rails",
+    "name": "Ruby on Rails",
+    "logo": "💎",
+    "image": "https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=400&h=300&fit=crop",
+    "tagline": "Convention over configuration",
+    "description": "Ruby on Rails is a server-side web application framework that emphasizes convention over configuration and follows the MVC pattern for rapid development.",
+    "difficulty": "Intermediate",
+    "timeToLearn": "4-6 months",
+    "careers": ["Rails Developer", "Full Stack Developer", "Backend Developer", "Startup Developer"],
+    "technologies": ["Ruby", "Rails", "PostgreSQL", "Redis", "Sidekiq"],
+    "languages": ["Ruby", "HTML", "CSS", "JavaScript", "SQL"],
+    "prerequisites": ["Ruby basics", "Object-oriented programming", "Database fundamentals"],
+    
+    "setup": {
+      "steps": [
+        "Install Ruby (v3.0+)",
+        "Install Rails gem",
+        "Set up PostgreSQL or SQLite",
+        "Install Node.js for asset pipeline",
+        "Configure your development environment"
+      ],
+      "commands": [
+        "ruby --version",
+        "gem install rails",
+        "rails --version",
+        "rails new myapp",
+        "rails server"
+      ]
+    },
+    
+    "roadmap": [
+      "Learn Ruby programming language",
+      "Understand Rails MVC architecture",
+      "Master Active Record ORM",
+      "Build views with ERB templates",
+      "Implement user authentication with Devise",
+      "Work with Action Cable for real-time features",
+      "Test with RSpec or Minitest",
+      "Deploy to Heroku or other platforms"
+    ],
+    
+    "resources": {
+      "documentation": [
+        { "name": "Rails Guides", "url": "https://guides.rubyonrails.org/" },
+        { "name": "Ruby Documentation", "url": "https://ruby-doc.org/" }
+      ],
+      "tutorials": [
+        { "name": "Ruby on Rails Tutorial", "url": "https://www.railstutorial.org/" },
+        { "name": "GoRails Screencasts", "url": "https://gorails.com/" },
+        { "name": "The Odin Project - Rails", "url": "https://www.theodinproject.com/" }
+      ],
+      "githubRepos": [
+        { "name": "Awesome Rails", "url": "https://github.com/gramantin/awesome-rails" },
+        { "name": "Rails Sample App", "url": "https://github.com/railstutorial/sample_app_6th_ed" }
+      ],
+      "certifications": [
+        { "name": "Ruby on Rails Developer", "provider": "Udemy" }
+      ],
+      "articles": [
+        { "name": "Rails Doctrine", "url": "https://rubyonrails.org/doctrine" }
+      ]
+    },
+    
+    "applications": [
+      "E-commerce platforms",
+      "SaaS applications",
+      "Social networks",
+      "Project management tools",
+      "Content management systems",
+      "Marketplace platforms"
+    ],
+    
+    "pros": [
+      "Rapid development with conventions",
+      "Elegant and readable code",
+      "Strong community and gems ecosystem",
+      "Great for MVPs and startups"
+    ],
+    
+    "cons": [
+      "Can be slow for high-traffic sites",
+      "Less popular than JavaScript frameworks",
+      "Opinionated structure may feel restrictive"
+    ]
+  },
+
+  {
+    "id": "nextjs-react",
+    "name": "Next.js (React)",
+    "logo": "▲",
+    "image": "https://images.unsplash.com/photo-1633356122544-f134324a6cee?w=400&h=300&fit=crop",
+    "tagline": "The React framework for production",
+    "description": "Next.js is a React framework that provides server-side rendering, static site generation, and powerful features for building modern web applications.",
+    "difficulty": "Intermediate",
+    "timeToLearn": "3-5 months",
+    "careers": ["Frontend Developer", "Full Stack Developer", "React Developer", "Web Developer"],
+    "technologies": ["Next.js", "React", "Node.js", "Vercel"],
+    "languages": ["JavaScript", "TypeScript", "HTML", "CSS"],
+    "prerequisites": ["React fundamentals", "JavaScript ES6+", "Basic Node.js"],
+    
+    "setup": {
+      "steps": [
+        "Install Node.js (v18+)",
+        "Create Next.js app with create-next-app",
+        "Configure TypeScript (optional)",
+        "Set up your preferred styling solution",
+        "Install additional dependencies as needed"
+      ],
+      "commands": [
+        "npx create-next-app@latest my-app",
+        "cd my-app",
+        "npm run dev",
+        "npm run build",
+        "npm start"
+      ]
+    },
+    
+    "roadmap": [
+      "Master React fundamentals",
+      "Learn Next.js routing and pages",
+      "Understand server-side rendering (SSR)",
+      "Work with static site generation (SSG)",
+      "Implement API routes",
+      "Master data fetching strategies",
+      "Optimize images and performance",
+      "Deploy to Vercel or other platforms"
+    ],
+    
+    "resources": {
+      "documentation": [
+        { "name": "Next.js Documentation", "url": "https://nextjs.org/docs" },
+        { "name": "React Documentation", "url": "https://react.dev/" }
+      ],
+      "tutorials": [
+        { "name": "Next.js Learn Course", "url": "https://nextjs.org/learn" },
+        { "name": "Traversy Media - Next.js", "url": "https://www.youtube.com/@TraversyMedia" },
+        { "name": "Web Dev Simplified", "url": "https://www.youtube.com/@WebDevSimplified" }
+      ],
+      "githubRepos": [
+        { "name": "Next.js Examples", "url": "https://github.com/vercel/next.js/tree/canary/examples" },
+        { "name": "Awesome Next.js", "url": "https://github.com/unicodeveloper/awesome-nextjs" }
+      ],
+      "certifications": [
+        { "name": "React Developer Certification", "provider": "Meta" }
+      ],
+      "articles": [
+        { "name": "Next.js vs Create React App", "url": "https://nextjs.org/" }
+      ]
+    },
+    
+    "applications": [
+      "E-commerce websites",
+      "Marketing websites",
+      "SaaS applications",
+      "Blogs and content sites",
+      "Dashboards",
+      "Portfolio websites"
+    ],
+    
+    "pros": [
+      "Built-in SEO optimization",
+      "Excellent performance with SSR/SSG",
+      "File-based routing system",
+      "Great developer experience"
+    ],
+    
+    "cons": [
+      "Learning curve for SSR concepts",
+      "Can be overkill for simple sites",
+      "Vendor lock-in with some features"
+    ]
+  },
+
+  {
+    "id": "dotnet-aspnet",
+    "name": ".NET Core / ASP.NET",
+    "logo": "🔷",
+    "image": "https://images.unsplash.com/photo-1555099962-4199c345e5dd?w=400&h=300&fit=crop",
+    "tagline": "Microsoft's enterprise framework",
+    "description": ".NET Core with ASP.NET is Microsoft's cross-platform framework for building modern, cloud-based web applications and services.",
+    "difficulty": "Intermediate to Advanced",
+    "timeToLearn": "5-7 months",
+    "careers": [".NET Developer", "Enterprise Developer", "Backend Developer", "C# Developer"],
+    "technologies": ["ASP.NET Core", "Entity Framework", "SQL Server", "Azure"],
+    "languages": ["C#", "HTML", "CSS", "JavaScript", "SQL"],
+    "prerequisites": ["C# fundamentals", "OOP concepts", "Database knowledge"],
+    
+    "setup": {
+      "steps": [
+        "Install .NET SDK (v7.0+)",
+        "Install Visual Studio or VS Code",
+        "Set up SQL Server or use LocalDB",
+        "Install Entity Framework Core tools",
+        "Configure IIS or Kestrel for hosting"
+      ],
+      "commands": [
+        "dotnet --version",
+        "dotnet new webapi -n MyApi",
+        "dotnet restore",
+        "dotnet build",
+        "dotnet run"
+      ]
+    },
+    
+    "roadmap": [
+      "Learn C# programming language",
+      "Understand ASP.NET Core architecture",
+      "Master Entity Framework Core",
+      "Build RESTful APIs",
+      "Implement authentication with Identity",
+      "Work with Razor Pages or MVC",
+      "Learn dependency injection",
+      "Deploy to Azure or on-premises"
+    ],
+    
+    "resources": {
+      "documentation": [
+        { "name": "ASP.NET Documentation", "url": "https://docs.microsoft.com/aspnet/" },
+        { "name": "C# Programming Guide", "url": "https://docs.microsoft.com/dotnet/csharp/" }
+      ],
+      "tutorials": [
+        { "name": "Microsoft Learn - ASP.NET", "url": "https://learn.microsoft.com/" },
+        { "name": "Tim Corey YouTube", "url": "https://www.youtube.com/@IAmTimCorey" },
+        { "name": "Pluralsight - .NET Path", "url": "https://www.pluralsight.com/" }
+      ],
+      "githubRepos": [
+        { "name": "ASP.NET Core Samples", "url": "https://github.com/dotnet/AspNetCore.Docs" },
+        { "name": "Clean Architecture .NET", "url": "https://github.com/jasontaylordev/CleanArchitecture" }
+      ],
+      "certifications": [
+        { "name": "Microsoft Certified: Azure Developer", "provider": "Microsoft" },
+        { "name": "C# Certification", "provider": "Microsoft" }
+      ],
+      "articles": [
+        { "name": ".NET Core vs .NET Framework", "url": "https://docs.microsoft.com/" }
+      ]
+    },
+    
+    "applications": [
+      "Enterprise web applications",
+      "RESTful APIs and microservices",
+      "Cloud-native applications",
+      "E-commerce platforms",
+      "Financial systems",
+      "Healthcare applications"
+    ],
+    
+    "pros": [
+      "Excellent performance and scalability",
+      "Strong typing with C#",
+      "Great tooling and IDE support",
+      "Robust security features"
+    ],
+    
+    "cons": [
+      "Steeper learning curve",
+      "Microsoft ecosystem dependency",
+      "Can be verbose compared to other frameworks"
+    ]
+  },
+
+  {
+    "id": "vue-nuxt",
+    "name": "Vue.js / Nuxt.js",
+    "logo": "💚",
+    "image": "https://images.unsplash.com/photo-1593720213428-28a5b9e94613?w=400&h=300&fit=crop",
+    "tagline": "The progressive JavaScript framework",
+    "description": "Vue.js is an approachable, performant framework for building web interfaces. Nuxt.js extends Vue with server-side rendering and static site generation.",
+    "difficulty": "Beginner to Intermediate",
+    "timeToLearn": "3-4 months",
+    "careers": ["Frontend Developer", "Vue Developer", "Full Stack Developer", "Web Developer"],
+    "technologies": ["Vue.js", "Nuxt.js", "Vuex/Pinia", "Vite"],
+    "languages": ["JavaScript", "TypeScript", "HTML", "CSS"],
+    "prerequisites": ["JavaScript basics", "HTML/CSS", "Basic web concepts"],
+    
+    "setup": {
+      "steps": [
+        "Install Node.js (v16+)",
+        "Create Vue app with create-vue",
+        "Or create Nuxt app with create-nuxt-app",
+        "Install Vue DevTools browser extension",
+        "Set up your preferred styling solution"
+      ],
+      "commands": [
+        "npm create vue@latest",
+        "npm install",
+        "npm run dev",
+        "npx nuxi init my-nuxt-app",
+        "npm run build"
+      ]
+    },
+    
+    "roadmap": [
+      "Learn JavaScript and ES6+ features",
+      "Understand Vue components and templates",
+      "Master Vue reactivity system",
+      "Work with Vue Router for navigation",
+      "Implement state management with Pinia",
+      "Learn Composition API",
+      "Build with Nuxt.js for SSR/SSG",
+      "Deploy Vue/Nuxt applications"
+    ],
+    
+    "resources": {
+      "documentation": [
+        { "name": "Vue.js Documentation", "url": "https://vuejs.org/" },
+        { "name": "Nuxt.js Documentation", "url": "https://nuxt.com/" },
+        { "name": "Pinia Documentation", "url": "https://pinia.vuejs.org/" }
+      ],
+      "tutorials": [
+        { "name": "Vue Mastery", "url": "https://www.vuemastery.com/" },
+        { "name": "The Net Ninja - Vue Tutorial", "url": "https://www.youtube.com/@NetNinja" },
+        { "name": "Vue School", "url": "https://vueschool.io/" }
+      ],
+      "githubRepos": [
+        { "name": "Awesome Vue", "url": "https://github.com/vuejs/awesome-vue" },
+        { "name": "Vue 3 Examples", "url": "https://github.com/vuejs/vue-next" },
+        { "name": "Nuxt Examples", "url": "https://github.com/nuxt/examples" }
+      ],
+      "certifications": [
+        { "name": "Vue.js Certification", "provider": "Vue School" }
+      ],
+      "articles": [
+        { "name": "Vue vs React comparison", "url": "https://vuejs.org/" }
+      ]
+    },
+    
+    "applications": [
+      "Single-page applications",
+      "Progressive web apps",
+      "Admin dashboards",
+      "E-commerce frontends",
+      "Static websites with Nuxt",
+      "Real-time applications"
+    ],
+    
+    "pros": [
+      "Easy to learn and approachable",
+      "Flexible and progressive",
+      "Great documentation",
+      "Smaller bundle size than React/Angular"
+    ],
+    
+    "cons": [
+      "Smaller ecosystem than React",
+      "Less corporate backing",
+      "Fewer job opportunities compared to React"
+    ]
+  },
+
+  {
+    "id": "spring-boot",
+    "name": "Spring Boot (Java)",
+    "logo": "🍃",
+    "image": "https://images.unsplash.com/photo-1517694712202-14dd9538aa97?w=400&h=300&fit=crop",
+    "tagline": "Enterprise Java made easy",
+    "description": "Spring Boot is an opinionated framework built on top of Spring that simplifies the development of production-ready Java applications.",
+    "difficulty": "Advanced",
+    "timeToLearn": "6-9 months",
+    "careers": ["Java Developer", "Backend Developer", "Enterprise Developer", "Microservices Architect"],
+    "technologies": ["Spring Boot", "Spring MVC", "Hibernate", "MySQL/PostgreSQL"],
+    "languages": ["Java", "SQL", "HTML", "CSS"],
+    "prerequisites": ["Java fundamentals", "OOP concepts", "SQL knowledge", "Maven/Gradle"],
+    
+    "setup": {
+      "steps": [
+        "Install Java JDK (v17+)",
+        "Install Maven or Gradle",
+        "Use Spring Initializr to generate project",
+        "Install IntelliJ IDEA or Eclipse",
+        "Set up database (MySQL, PostgreSQL, H2)"
+      ],
+      "commands": [
+        "java --version",
+        "mvn --version",
+        "mvn spring-boot:run",
+        "mvn clean install",
+        "java -jar target/myapp.jar"
+      ]
+    },
+    
+    "roadmap": [
+      "Master Java programming fundamentals",
+      "Learn Spring Core and Dependency Injection",
+      "Understand Spring Boot auto-configuration",
+      "Build REST APIs with Spring MVC",
+      "Work with Spring Data JPA",
+      "Implement security with Spring Security",
+      "Learn microservices architecture",
+      "Deploy to cloud platforms"
+    ],
+    
+    "resources": {
+      "documentation": [
+        { "name": "Spring Boot Documentation", "url": "https://spring.io/projects/spring-boot" },
+        { "name": "Spring Guides", "url": "https://spring.io/guides" },
+        { "name": "Baeldung Spring Tutorials", "url": "https://www.baeldung.com/" }
+      ],
+      "tutorials": [
+        { "name": "Spring Boot Tutorial", "url": "https://spring.io/quickstart" },
+        { "name": "Java Brains YouTube", "url": "https://www.youtube.com/@Java.Brains" },
+        { "name": "Amigoscode Spring Boot", "url": "https://www.youtube.com/@amigoscode" }
+      ],
+      "githubRepos": [
+        { "name": "Spring Boot Examples", "url": "https://github.com/spring-projects/spring-boot" },
+        { "name": "Spring Petclinic", "url": "https://github.com/spring-projects/spring-petclinic" }
+      ],
+      "certifications": [
+        { "name": "Spring Professional Certification", "provider": "VMware/Spring" },
+        { "name": "Oracle Java Certification", "provider": "Oracle" }
+      ],
+      "articles": [
+        { "name": "Spring Boot Best Practices", "url": "https://spring.io/" }
+      ]
+    },
+    
+    "applications": [
+      "Enterprise applications",
+      "Microservices architecture",
+      "RESTful web services",
+      "Banking and financial systems",
+      "E-commerce platforms",
+      "Cloud-native applications"
+    ],
+    
+    "pros": [
+      "Robust and production-ready",
+      "Excellent for enterprise applications",
+      "Strong community and ecosystem",
+      "Great scalability and performance"
+    ],
+    
+    "cons": [
+      "Steep learning curve",
+      "Verbose compared to modern frameworks",
+      "Heavy memory footprint"
+    ]
+  },
+
+  {
+    "id": "jamstack",
+    "name": "JAMstack",
+    "logo": "⚡",
+    "image": "https://images.unsplash.com/photo-1547954575-855750c57bd3?w=400&h=300&fit=crop",
+    "tagline": "Modern web architecture",
+    "description": "JAMstack (JavaScript, APIs, Markup) is a modern web development architecture based on client-side JavaScript, reusable APIs, and prebuilt Markup.",
+    "difficulty": "Intermediate",
+    "timeToLearn": "3-5 months",
+    "careers": ["Frontend Developer", "JAMstack Developer", "Web Developer", "Static Site Developer"],
+    "technologies": ["Gatsby", "Next.js", "Netlify", "Contentful", "GraphQL"],
+    "languages": ["JavaScript", "HTML", "CSS", "GraphQL"],
+    "prerequisites": ["JavaScript fundamentals", "React/Vue basics", "Git", "API concepts"],
+    
+    "setup": {
+      "steps": [
+        "Install Node.js (v18+)",
+        "Choose a static site generator (Gatsby, Next.js, Hugo)",
+        "Set up a headless CMS (Contentful, Sanity, Strapi)",
+        "Configure deployment platform (Netlify, Vercel)",
+        "Set up Git for version control"
+      ],
+      "commands": [
+        "npx gatsby new my-site",
+        "gatsby develop",
+        "gatsby build",
+        "netlify deploy",
+        "vercel deploy"
+      ]
+    },
+    
+    "roadmap": [
+      "Learn JavaScript and modern frameworks",
+      "Understand static site generation",
+      "Work with headless CMS platforms",
+      "Master GraphQL for data fetching",
+      "Implement continuous deployment",
+      "Optimize for performance and SEO",
+      "Learn serverless functions",
+      "Deploy to CDN platforms"
+    ],
+    
+    "resources": {
+      "documentation": [
+        { "name": "JAMstack.org", "url": "https://jamstack.org/" },
+        { "name": "Gatsby Documentation", "url": "https://www.gatsbyjs.com/docs/" },
+        { "name": "Netlify Docs", "url": "https://docs.netlify.com/" }
+      ],
+      "tutorials": [
+        { "name": "JAMstack Tutorial", "url": "https://jamstack.org/generators/" },
+        { "name": "Web Dev Simplified", "url": "https://www.youtube.com/@WebDevSimplified" },
+        { "name": "freeCodeCamp JAMstack", "url": "https://www.freecodecamp.org/" }
+      ],
+      "githubRepos": [
+        { "name": "Awesome JAMstack", "url": "https://github.com/automata/awesome-jamstack" },
+        { "name": "JAMstack Examples", "url": "https://github.com/netlify/jamstack-explorers" }
+      ],
+      "certifications": [
+        { "name": "Netlify Certification", "provider": "Netlify" }
+      ],
+      "articles": [
+        { "name": "What is JAMstack?", "url": "https://jamstack.org/what-is-jamstack/" }
+      ]
+    },
+    
+    "applications": [
+      "Marketing websites",
+      "Blogs and content sites",
+      "E-commerce storefronts",
+      "Documentation sites",
+      "Portfolio websites",
+      "Landing pages"
+    ],
+    
+    "pros": [
+      "Excellent performance and speed",
+      "Better security (no server to hack)",
+      "Lower hosting costs",
+      "Great developer experience"
+    ],
+    
+    "cons": [
+      "Build times can be long for large sites",
+      "Not suitable for highly dynamic content",
+      "Learning curve for new concepts"
+    ]
+  },
+
+  {
+    "id": "golang-web",
+    "name": "Go (Golang) Web",
+    "logo": "🐹",
+    "image": "https://images.unsplash.com/photo-1515879218367-8466d910aaa4?w=400&h=300&fit=crop",
+    "tagline": "Fast, simple, reliable",
+    "description": "Go (Golang) is a statically typed, compiled language designed at Google that excels at building fast, reliable, and efficient web services and APIs.",
+    "difficulty": "Intermediate",
+    "timeToLearn": "3-5 months",
+    "careers": ["Backend Developer", "Go Developer", "DevOps Engineer", "Microservices Developer"],
+    "technologies": ["Go", "Gin", "GORM", "PostgreSQL", "Docker"],
+    "languages": ["Go", "SQL", "HTML"],
+    "prerequisites": ["Basic programming concepts", "HTTP fundamentals", "Database basics"],
+    
+    "setup": {
+      "steps": [
+        "Install Go (v1.20+) from golang.org",
+        "Set up GOPATH and workspace",
+        "Install a code editor with Go support (VS Code, GoLand)",
+        "Install popular frameworks (Gin, Echo, Fiber)",
+        "Set up PostgreSQL or MySQL"
+      ],
+      "commands": [
+        "go version",
+        "go mod init myapp",
+        "go get -u github.com/gin-gonic/gin",
+        "go run main.go",
+        "go build"
+      ]
+    },
+    
+    "roadmap": [
+      "Learn Go syntax and fundamentals",
+      "Understand goroutines and channels",
+      "Build HTTP servers with net/http",
+      "Work with web frameworks (Gin, Echo)",
+      "Implement database access with GORM",
+      "Learn middleware and routing",
+      "Build RESTful APIs",
+      "Deploy Go applications with Docker"
+    ],
+    
+    "resources": {
+      "documentation": [
+        { "name": "Go Documentation", "url": "https://go.dev/doc/" },
+        { "name": "Gin Framework", "url": "https://gin-gonic.com/" },
+        { "name": "GORM Documentation", "url": "https://gorm.io/" }
+      ],
+      "tutorials": [
+        { "name": "Go by Example", "url": "https://gobyexample.com/" },
+        { "name": "Tech With Tim - Go Tutorial", "url": "https://www.youtube.com/@TechWithTim" },
+        { "name": "freeCodeCamp - Go Course", "url": "https://www.freecodecamp.org/" }
+      ],
+      "githubRepos": [
+        { "name": "Awesome Go", "url": "https://github.com/avelino/awesome-go" },
+        { "name": "Go Web Examples", "url": "https://github.com/gowebexamples/gowebexamples" }
+      ],
+      "certifications": [
+        { "name": "Go Programming Certification", "provider": "Udemy" }
+      ],
+      "articles": [
+        { "name": "Effective Go", "url": "https://go.dev/doc/effective_go" }
+      ]
+    },
+    
+    "applications": [
+      "RESTful APIs and microservices",
+      "Cloud-native applications",
+      "DevOps tools and CLI applications",
+      "Real-time services",
+      "Network servers",
+      "System programming"
+    ],
+    
+    "pros": [
+      "Excellent performance and concurrency",
+      "Simple and readable syntax",
+      "Fast compilation times",
+      "Great standard library"
+    ],
+    
+    "cons": [
+      "Smaller ecosystem than Java/Python",
+      "No generics until recently",
+      "Error handling can be verbose"
+    ]
+  },
+
+  {
+    "id": "express-nodejs",
+    "name": "Express.js (Node.js)",
+    "logo": "🚂",
+    "image": "https://images.unsplash.com/photo-1618477388954-7852f32655ec?w=400&h=300&fit=crop",
+    "tagline": "Fast, unopinionated, minimalist",
+    "description": "Express.js is a minimal and flexible Node.js web application framework that provides a robust set of features for web and mobile applications.",
+    "difficulty": "Beginner to Intermediate",
+    "timeToLearn": "2-3 months",
+    "careers": ["Backend Developer", "Node.js Developer", "API Developer", "Full Stack Developer"],
+    "technologies": ["Express.js", "Node.js", "MongoDB", "Passport.js"],
+    "languages": ["JavaScript", "TypeScript", "SQL"],
+    "prerequisites": ["JavaScript fundamentals", "Node.js basics", "HTTP concepts"],
+    
+    "setup": {
+      "steps": [
+        "Install Node.js (v18+)",
+        "Initialize npm project",
+        "Install Express.js",
+        "Set up nodemon for development",
+        "Configure environment variables with dotenv"
+      ],
+      "commands": [
+        "npm init -y",
+        "npm install express",
+        "npm install --save-dev nodemon",
+        "node app.js",
+        "npm start"
+      ]
+    },
+    
+    "roadmap": [
+      "Learn JavaScript and ES6+ features",
+      "Understand Node.js fundamentals",
+      "Master Express routing and middleware",
+      "Build RESTful APIs",
+      "Implement authentication with JWT",
+      "Work with databases (MongoDB, PostgreSQL)",
+      "Handle errors and validation",
+      "Deploy Node.js applications"
+    ],
+    
+    "resources": {
+      "documentation": [
+        { "name": "Express.js Documentation", "url": "https://expressjs.com/" },
+        { "name": "Node.js Documentation", "url": "https://nodejs.org/docs/" }
+      ],
+      "tutorials": [
+        { "name": "The Net Ninja - Node.js", "url": "https://www.youtube.com/@NetNinja" },
+        { "name": "Traversy Media - Express Crash Course", "url": "https://www.youtube.com/@TraversyMedia" },
+        { "name": "freeCodeCamp Node.js", "url": "https://www.freecodecamp.org/" }
+      ],
+      "githubRepos": [
+        { "name": "Awesome Express", "url": "https://github.com/rajikaimal/awesome-express" },
+        { "name": "Express Examples", "url": "https://github.com/expressjs/express/tree/master/examples" }
+      ],
+      "certifications": [
+        { "name": "Node.js Certification", "provider": "OpenJS Foundation" }
+      ],
+      "articles": [
+        { "name": "Express Best Practices", "url": "https://expressjs.com/en/advanced/best-practice-performance.html" }
+      ]
+    },
+    
+    "applications": [
+      "RESTful APIs",
+      "Real-time applications with Socket.io",
+      "Microservices",
+      "Proxy servers",
+      "Authentication services",
+      "Server-side rendering"
+    ],
+    
+    "pros": [
+      "Minimal and flexible",
+      "Large ecosystem of middleware",
+      "Easy to learn",
+      "Great for building APIs quickly"
+    ],
+    
+    "cons": [
+      "Callback hell (though solved with async/await)",
+      "Requires manual setup for many features",
+      "Not opinionated (can be overwhelming)"
+    ]
+  }
+]
